@@ -7,7 +7,6 @@ import java.net.URI;
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
-import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
@@ -32,10 +31,10 @@ public class PeticionCrawler {
 
         Movie movie = gson.fromJson(body, Movie.class);
 
-        List<String> personajes = Collections.singletonList(movie.getCharacters().toString());
+        List<String> personajes = movie.getCharacters();
 
         for(String personaje : personajes){
-            System.out.println(personajes);
+            System.out.println(personaje);
         }
 
 

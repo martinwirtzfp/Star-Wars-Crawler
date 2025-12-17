@@ -10,11 +10,11 @@ public class Movie {
     String director;
     String producer;
     String release_date;
-    List<Characters> characters;
-    List<Planets> planets;
-    List<Starships> starships;
-    List<Vehicles> vehicles;
-    List<Species> species;
+    List<String> characters;
+    List<String> planets;
+    List<String> starships;
+    List<String> vehicles;
+    List<String> species;
     String created;
     String edited;
     String url;
@@ -85,43 +85,43 @@ public class Movie {
         this.release_date = release_date;
     }
 
-    public List<Characters> getCharacters() {
+    public List<String> getCharacters() {
         return characters;
     }
 
-    public void setCharacters(List<Characters> characters) {
+    public void setCharacters(List<String> characters) {
         this.characters = characters;
     }
 
-    public List<Planets> getPlanets() {
+    public List<String> getPlanets() {
         return planets;
     }
 
-    public void setPlanets(List<Planets> planets) {
+    public void setPlanets(List<String> planets) {
         this.planets = planets;
     }
 
-    public List<Starships> getStarships() {
+    public List<String> getStarships() {
         return starships;
     }
 
-    public void setStarships(List<Starships> starships) {
+    public void setStarships(List<String> starships) {
         this.starships = starships;
     }
 
-    public List<Vehicles> getVehicles() {
+    public List<String> getVehicles() {
         return vehicles;
     }
 
-    public void setVehicles(List<Vehicles> vehicles) {
+    public void setVehicles(List<String> vehicles) {
         this.vehicles = vehicles;
     }
 
-    public List<Species> getSpecies() {
+    public List<String> getSpecies() {
         return species;
     }
 
-    public void setSpecies(List<Species> species) {
+    public void setSpecies(List<String> species) {
         this.species = species;
     }
 
@@ -149,3 +149,4 @@ public class Movie {
         this.url = url;
     }
 }
+
