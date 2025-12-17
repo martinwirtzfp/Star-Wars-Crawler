@@ -1,7 +1,5 @@
 package martin.msn.psp;
 
-import java.net.URI;
-import java.net.http.HttpRequest;
 import java.util.Scanner;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
@@ -9,7 +7,7 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
 
-        PeticionPrueba peticionPrueba = new PeticionPrueba();
+        PeticionCrawler peticionPrueba = new PeticionCrawler();
         Scanner scanner = new Scanner(System.in);
         //Menú de selección de película
         System.out.println("Escoge qué película de la saga quieres ver: ");
@@ -19,10 +17,12 @@ public class Main {
             case 1 -> {
                 peticionPrueba.queryMovie(opcion);
             }
-            default -> System.out.println("Error, pringao. Sólo hay una puta peli joder");
+            default -> System.out.println("No hay más películas disponibles en este momento :(");
 
         }
-
+        scanner.close();
 
     }
+
+
 }

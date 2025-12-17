@@ -1,5 +1,7 @@
 package martin.msn.psp.model;
 
+import java.util.List;
+
 public class Characters {
     String name;
     String height;
@@ -10,32 +12,14 @@ public class Characters {
     String birth_year;
     String gender;
     String homeworld;
-    String films;
-    String species;
-    String vehicles;
-    String starships;
+    List<Movie> films;
+    Species species;
+    List<Vehicles> vehicles;
+    List<Starships> starships;
     String created;
     String edited;
     String url;
 
-    public Characters(String name, String height, String mass, String hair_color, String skin_color, String eye_color, String birth_year, String gender, String homeworld, String films, String species, String vehicles, String starships, String created, String edited, String url) {
-        this.name = name;
-        this.height = height;
-        this.mass = mass;
-        this.hair_color = hair_color;
-        this.skin_color = skin_color;
-        this.eye_color = eye_color;
-        this.birth_year = birth_year;
-        this.gender = gender;
-        this.homeworld = homeworld;
-        this.films = films;
-        this.species = species;
-        this.vehicles = vehicles;
-        this.starships = starships;
-        this.created = created;
-        this.edited = edited;
-        this.url = url;
-    }
 
     @Override
     public String toString() {
@@ -131,35 +115,33 @@ public class Characters {
         this.homeworld = homeworld;
     }
 
-    public String getFilms() {
-        return films;
-    }
+    public List<Movie> getFilms() {return this.films;}
 
-    public void setFilms(String films) {
+    public void setFilms(List<Movie> films) {
         this.films = films;
     }
 
-    public String getSpecies() {
+    public Species getSpecies() {
         return species;
     }
 
-    public void setSpecies(String species) {
+    public void setSpecies(Species species) {
         this.species = species;
     }
 
-    public String getVehicles() {
-        return vehicles;
+    public List<Vehicles> getVehicles() {
+        return this.vehicles;
     }
 
-    public void setVehicles(String vehicles) {
+    public void setVehicles(List<Vehicles> vehicles) {
         this.vehicles = vehicles;
     }
 
-    public String getStarships() {
-        return starships;
+    public List<Starships> getStarships() {
+        return this.starships;
     }
 
-    public void setStarships(String starships) {
+    public void setStarships(List<Starships>starships) {
         this.starships = starships;
     }
 

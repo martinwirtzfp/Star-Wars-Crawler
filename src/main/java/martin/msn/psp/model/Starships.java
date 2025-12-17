@@ -1,5 +1,7 @@
 package martin.msn.psp.model;
 
+import java.util.List;
+
 public class Starships {
     String name;
     String model;
@@ -7,23 +9,23 @@ public class Starships {
     String cost_in_credits;
     String length;
     String max_atmosphering_speed;
-    String crew;
-    String passengers;
+    List<Characters> crew;
+    List<Characters> passengers;
     String cargo_capacity;
     String consumables;
     String hyperdrive_rating;
     String MGLT;
     String starship_class;
-    String pilots;
-    String films;
+    List<Characters> pilots;
+    List<Movie> films;
     String created;
     String edited;
     String url;
 
   @Override
-
-
-
+    public String toString() {
+        return "Starships [name=" + name + ", model=" + model + ", manufacturer=" + manufacturer + ", cost_in_credits=" + cost_in_credits + ", length=" + length + ", max_atmosphering_speed=" + max_atmosphering_speed + ", crew=" + crew + ", passengers=" + passengers + ", cargo_capacity=" + cargo_capacity + ", consumables=" + consumables + ", hyperdrive_rating=" + hyperdrive_rating + ", MGLT=" + MGLT + ", starship_class=" + starship_class + ", pilots=" + pilots + ", films=" + films + ", created=" + created + ", edited=" + edited + ", url=" + url + "]";
+    }
     public String getName() {
         return name;
     }
@@ -72,19 +74,19 @@ public class Starships {
         this.max_atmosphering_speed = max_atmosphering_speed;
     }
 
-    public String getCrew() {
+    public List<Characters> getCrew() {
         return crew;
     }
 
-    public void setCrew(String crew) {
+    public void setCrew(List<Characters> crew) {
         this.crew = crew;
     }
 
-    public String getPassengers() {
+    public List<Characters> getPassengers() {
         return passengers;
     }
 
-    public void setPassengers(String passengers) {
+    public void setPassengers(List<Characters> passengers) {
         this.passengers = passengers;
     }
 
@@ -128,19 +130,19 @@ public class Starships {
         this.starship_class = starship_class;
     }
 
-    public String getPilots() {
+    public List<Characters> getPilots() {
         return pilots;
     }
 
-    public void setPilots(String pilots) {
+    public void setPilots(List<Characters> pilots) {
         this.pilots = pilots;
     }
 
-    public String getFilms() {
+    public List<Movie> getFilms() {
         return films;
     }
 
-    public void setFilms(String films) {
+    public void setFilms(List<Movie> films) {
         this.films = films;
     }
 

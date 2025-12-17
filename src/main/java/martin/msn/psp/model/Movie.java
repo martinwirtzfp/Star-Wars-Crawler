@@ -4,19 +4,17 @@ import java.util.List;
 
 public class Movie {
 
-
-
     String title;
     int episode_id;
     String opening_crawl;
     String director;
     String producer;
     String release_date;
-    Characters characters;
-    List<String> planets;
-    List<String> starships;
-    List<String> vehicles;
-    List<String> species;
+    List<Characters> characters;
+    List<Planets> planets;
+    List<Starships> starships;
+    List<Vehicles> vehicles;
+    List<Species> species;
     String created;
     String edited;
     String url;
@@ -87,43 +85,43 @@ public class Movie {
         this.release_date = release_date;
     }
 
-    public Characters getCharacters() {
+    public List<Characters> getCharacters() {
         return characters;
     }
 
-    public void setCharacters(Characters characters) {
+    public void setCharacters(List<Characters> characters) {
         this.characters = characters;
     }
 
-    public List<String> getPlanets() {
+    public List<Planets> getPlanets() {
         return planets;
     }
 
-    public void setPlanets(List<String> planets) {
+    public void setPlanets(List<Planets> planets) {
         this.planets = planets;
     }
 
-    public List<String> getStarships() {
+    public List<Starships> getStarships() {
         return starships;
     }
 
-    public void setStarships(List<String> starships) {
+    public void setStarships(List<Starships> starships) {
         this.starships = starships;
     }
 
-    public List<String> getVehicles() {
+    public List<Vehicles> getVehicles() {
         return vehicles;
     }
 
-    public void setVehicles(List<String> vehicles) {
+    public void setVehicles(List<Vehicles> vehicles) {
         this.vehicles = vehicles;
     }
 
-    public List<String> getSpecies() {
+    public List<Species> getSpecies() {
         return species;
     }
 
-    public void setSpecies(List<String> species) {
+    public void setSpecies(List<Species> species) {
         this.species = species;
     }
 

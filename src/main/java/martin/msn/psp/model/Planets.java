@@ -1,5 +1,7 @@
 package martin.msn.psp.model;
 
+import java.util.List;
+
 public class Planets {
     String name;
     String rotation_period;
@@ -10,28 +12,11 @@ public class Planets {
     String terrain;
     String surface_water;
     String population;
-    String residents;
-    String films;
+    List<Characters> residents;
+    List<Movie> films;
     String created;
     String edited;
     String url;
-
-    public Planets(String name, String rotation_period, String orbital_period, String diameter, String climate, String gravity, String terrain, String surface_water, String population, String residents, String films, String created, String edited, String url) {
-        this.name = name;
-        this.rotation_period = rotation_period;
-        this.orbital_period = orbital_period;
-        this.diameter = diameter;
-        this.climate = climate;
-        this.gravity = gravity;
-        this.terrain = terrain;
-        this.surface_water = surface_water;
-        this.population = population;
-        this.residents = residents;
-        this.films = films;
-        this.created = created;
-        this.edited = edited;
-        this.url = url;
-    }
 
     @Override
     public String toString() {
@@ -110,19 +95,19 @@ public class Planets {
         this.population = population;
     }
 
-    public String getResidents() {
-        return residents;
+    public List<Characters> getResidents() {
+        return this.residents;
     }
 
-    public void setResidents(String residents) {
+    public void setResidents(List<Characters> residents) {
         this.residents = residents;
     }
 
-    public String getFilms() {
+    public List<Movie> getFilms() {
         return films;
     }
 
-    public void setFilms(String films) {
+    public void setFilms(List<Movie> films) {
         this.films = films;
     }
 

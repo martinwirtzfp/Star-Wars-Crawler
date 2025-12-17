@@ -11,8 +11,8 @@ import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
-public class PeticionPrueba {
-        String baseUrl = "https://swapi.dev/api/";
+public class PeticionCrawler {
+        String baseUrl = "https://swapi.info/api/";
         Gson gson = new Gson();
     public void queryMovie(int idMovie){
         HttpClient client = HttpClient.newHttpClient();
