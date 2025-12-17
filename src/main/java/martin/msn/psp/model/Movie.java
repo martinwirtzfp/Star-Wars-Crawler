@@ -28,10 +28,10 @@ public class Movie {
                 ",\n  producer='" + producer + '\'' +
                 ",\n  release_date='" + release_date + '\'' +
                 ",\n  characters=" + characters +
-                ",\n  planets=" + planets.size() + " planetas" +
-                ",\n  starships=" + starships.size() + " naves" +
-                ",\n  vehicles=" + vehicles.size() + " vehículos" +
-                ",\n  species=" + species.size() + " especies" +
+                ",\n  planets=" + planets +
+                ",\n  starships=" + starships +
+                ",\n  vehicles=" + vehicles +
+                ",\n  species=" + species +
                 ",\n  created='" + created + '\'' +
                 ",\n  edited='" + edited + '\'' +
                 "\n}";

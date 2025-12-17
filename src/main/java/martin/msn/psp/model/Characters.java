@@ -12,10 +12,10 @@ public class Characters {
     String birth_year;
     String gender;
     String homeworld;
-    List<Movie> films;
-    Species species;
-    List<Vehicles> vehicles;
-    List<Starships> starships;
+    List<String> films;
+    List<String> species;
+    List<String> vehicles;
+    List<String> starships;
     String created;
     String edited;
     String url;
@@ -115,33 +115,33 @@ public class Characters {
         this.homeworld = homeworld;
     }
 
-    public List<Movie> getFilms() {return this.films;}
+    public List<String> getFilms() {return this.films;}
 
-    public void setFilms(List<Movie> films) {
+    public void setFilms(List<String> films) {
         this.films = films;
     }
 
-    public Species getSpecies() {
+    public List<String> getSpecies() {
         return species;
     }
 
-    public void setSpecies(Species species) {
+    public void setSpecies(List<String> species) {
         this.species = species;
     }
 
-    public List<Vehicles> getVehicles() {
+    public List<String> getVehicles() {
         return this.vehicles;
     }
 
-    public void setVehicles(List<Vehicles> vehicles) {
+    public void setVehicles(List<String> vehicles) {
         this.vehicles = vehicles;
     }
 
-    public List<Starships> getStarships() {
+    public List<String> getStarships() {
         return this.starships;
     }
 
-    public void setStarships(List<Starships>starships) {
+    public void setStarships(List<String> starships) {
         this.starships = starships;
     }
 

@@ -2,6 +2,7 @@ package martin.msn.psp;
 
 import com.google.gson.Gson;
 import martin.msn.psp.model.Movie;
+import martin.msn.psp.model.Planets;
 
 import java.net.URI;
 import java.net.http.HttpClient;
@@ -24,18 +25,27 @@ public class PeticionCrawler {
         CompletableFuture<HttpResponse<String>> future =
                 client.sendAsync(req, HttpResponse.BodyHandlers.ofString());
 
-        System.out.println("Petición enviada. El programa no se bloquea.");
-
         HttpResponse<String> response = future.join();
         String body = response.body();
 
         Movie movie = gson.fromJson(body, Movie.class);
+        System.out.println(movie);
+        List<String> planets = movie.getPlanets();
 
-        List<String> personajes = movie.getCharacters();
-
-        for(String personaje : personajes){
-            System.out.println(personaje);
+        for (String planet: planets){
+            HttpClient clientPlanets= HttpClient.newHttpClient();
+            HttpRequest request = HttpRequest.newBuilder()
+                    .uri(URI.create(planet))
+                    .GET()
+                    .build();
+            CompletableFuture<HttpResponse<String>> futurePlanet =
+                    clientPlanets.sendAsync(request, HttpResponse.BodyHandlers.ofString());
+            HttpResponse<String> responsePlanet = futurePlanet.join();
+            String bodyPlanet = responsePlanet.body();
+            Planets planetGson = gson.fromJson(bodyPlanet, Planets.class);
+            System.out.println(planetGson);
         }
+    }
 
 
 
@@ -44,4 +54,3 @@ public class PeticionCrawler {
 
 
 
-}

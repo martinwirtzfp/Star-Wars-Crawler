@@ -9,15 +9,15 @@ public class Starships {
     String cost_in_credits;
     String length;
     String max_atmosphering_speed;
-    List<Characters> crew;
-    List<Characters> passengers;
+    String crew;
+    String passengers;
     String cargo_capacity;
     String consumables;
     String hyperdrive_rating;
     String MGLT;
     String starship_class;
-    List<Characters> pilots;
-    List<Movie> films;
+    List<String> pilots;
+    List<String> films;
     String created;
     String edited;
     String url;
@@ -74,19 +74,19 @@ public class Starships {
         this.max_atmosphering_speed = max_atmosphering_speed;
     }
 
-    public List<Characters> getCrew() {
+    public String getCrew() {
         return crew;
     }
 
-    public void setCrew(List<Characters> crew) {
+    public void setCrew(String crew) {
         this.crew = crew;
     }
 
-    public List<Characters> getPassengers() {
+    public String getPassengers() {
         return passengers;
     }
 
-    public void setPassengers(List<Characters> passengers) {
+    public void setPassengers(String passengers) {
         this.passengers = passengers;
     }
 
@@ -130,19 +130,19 @@ public class Starships {
         this.starship_class = starship_class;
     }
 
-    public List<Characters> getPilots() {
+    public List<String> getPilots() {
         return pilots;
     }
 
-    public void setPilots(List<Characters> pilots) {
+    public void setPilots(List<String> pilots) {
         this.pilots = pilots;
     }
 
-    public List<Movie> getFilms() {
+    public List<String> getFilms() {
         return films;
     }
 
-    public void setFilms(List<Movie> films) {
+    public void setFilms(List<String> films) {
         this.films = films;
     }
 

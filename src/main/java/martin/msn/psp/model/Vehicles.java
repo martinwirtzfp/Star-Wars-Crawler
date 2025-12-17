@@ -10,12 +10,12 @@ public class Vehicles {
     String length;
     String max_atmosphering_speed;
     String crew;
-    List<Characters> passengers;
+    String passengers;
     String cargo_capacity;
     String consumables;
     String vehicle_class;
-    List<Characters> pilots;
-    List<Movie> films;
+    List<String> pilots;
+    List<String> films;
     String created;
     String edited;
     String url;
@@ -81,11 +81,11 @@ public class Vehicles {
         this.crew = crew;
     }
 
-    public List<Characters> getPassengers() {
+    public String getPassengers() {
         return passengers;
     }
 
-    public void setPassengers(List<Characters> passengers) {
+    public void setPassengers(String passengers) {
         this.passengers = passengers;
     }
 
@@ -113,19 +113,19 @@ public class Vehicles {
         this.vehicle_class = vehicle_class;
     }
 
-    public List<Characters> getPilots() {
+    public List<String> getPilots() {
         return pilots;
     }
 
-    public void setPilots(List<Characters> pilots) {
+    public void setPilots(List<String> pilots) {
         this.pilots = pilots;
     }
 
-    public List<Movie> getFilms() {
+    public List<String> getFilms() {
         return films;
     }
 
-    public void setFilms(List<Movie> films) {
+    public void setFilms(List<String> films) {
         this.films = films;
     }
 

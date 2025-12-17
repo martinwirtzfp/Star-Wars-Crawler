@@ -12,8 +12,8 @@ public class Species {
     String terrain;
     String surface_water;
     String population;
-    List<Characters> residents;
-    List<Movie> films;
+    List<String> residents;
+    List<String> films;
     String created;
     String edited;
     String url;
@@ -96,19 +96,19 @@ public class Species {
         this.population = population;
     }
 
-    public List<Characters> getResidents() {
+    public List<String> getResidents() {
         return residents;
     }
 
-    public void setResidents(List<Characters> residents) {
+    public void setResidents(List<String> residents) {
         this.residents = residents;
     }
 
-    public List<Movie> getFilms() {
+    public List<String> getFilms() {
         return films;
     }
 
-    public void setFilms(List<Movie> films) {
+    public void setFilms(List<String> films) {
         this.films = films;
     }
 
